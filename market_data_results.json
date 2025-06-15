@@ -1,0 +1,206 @@
+{
+  "event_title": "Elon Musk # of tweets June 6-13?",
+  "event_slug": "elon-musk-of-tweets-june-6-13",
+  "url": "https://polymarket.com/event/elon-musk-of-tweets-june-6-13?tid=1749808786451",
+  "markets": {
+    "Will Elon tweet 175\u2013199 times June 6\u201313?": {
+      "question": "Will Elon tweet 175\u2013199 times June 6\u201313?",
+      "buy_orders_count": 40,
+      "sell_orders_count": 45,
+      "market_id": "550114",
+      "order_book": {
+        "buy_orders": [
+          {
+            "price": 70.39999999999999,
+            "size": 373.33,
+            "total": 262.82432
+          },
+          {
+            "price": 70.0,
+            "size": 122.0,
+            "total": 85.39999999999999
+          },
+          {
+            "price": 69.39999999999999,
+            "size": 50.0,
+            "total": 34.699999999999996
+          },
+          {
+            "price": 69.0,
+            "size": 97.0,
+            "total": 66.92999999999999
+          },
+          {
+            "price": 60.8,
+            "size": 94.77,
+            "total": 57.62016
+          }
+        ],
+        "sell_orders": [
+          {
+            "price": 73.8,
+            "size": 47.0,
+            "total": 34.686
+          },
+          {
+            "price": 73.9,
+            "size": 20.29,
+            "total": 14.994309999999999
+          },
+          {
+            "price": 74.0,
+            "size": 1194.53,
+            "total": 883.9522
+          },
+          {
+            "price": 74.5,
+            "size": 262.61,
+            "total": 195.64445
+          },
+          {
+            "price": 74.6,
+            "size": 100.0,
+            "total": 74.6
+          }
+        ]
+      },
+      "best_bid": 70.39999999999999,
+      "best_bid_size": 373.33,
+      "best_ask": 73.8,
+      "best_ask_size": 47.0,
+      "midpoint_probability": 72.1,
+      "spread": 3.4000000000000057
+    },
+    "Will Elon tweet 200\u2013224 times June 6\u201313?": {
+      "question": "Will Elon tweet 200\u2013224 times June 6\u201313?",
+      "buy_orders_count": 38,
+      "sell_orders_count": 44,
+      "market_id": "550115",
+      "order_book": {
+        "buy_orders": [
+          {
+            "price": 26.0,
+            "size": 47.0,
+            "total": 12.22
+          },
+          {
+            "price": 25.0,
+            "size": 83.23,
+            "total": 20.8075
+          },
+          {
+            "price": 24.0,
+            "size": 20.0,
+            "total": 4.8
+          },
+          {
+            "price": 22.0,
+            "size": 238.19,
+            "total": 52.4018
+          },
+          {
+            "price": 21.099999999999998,
+            "size": 44.0,
+            "total": 9.283999999999999
+          }
+        ],
+        "sell_orders": [
+          {
+            "price": 36.199999999999996,
+            "size": 269.0,
+            "total": 97.378
+          },
+          {
+            "price": 36.3,
+            "size": 100.0,
+            "total": 36.3
+          },
+          {
+            "price": 36.4,
+            "size": 35.0,
+            "total": 12.74
+          },
+          {
+            "price": 36.6,
+            "size": 55.0,
+            "total": 20.13
+          },
+          {
+            "price": 36.8,
+            "size": 70.0,
+            "total": 25.759999999999998
+          }
+        ]
+      },
+      "best_bid": 26.0,
+      "best_bid_size": 47.0,
+      "best_ask": 36.199999999999996,
+      "best_ask_size": 269.0,
+      "midpoint_probability": 31.099999999999998,
+      "spread": 10.199999999999996
+    },
+    "Will Elon tweet 225\u2013249 times June 6\u201313?": {
+      "question": "Will Elon tweet 225\u2013249 times June 6\u201313?",
+      "buy_orders_count": 4,
+      "sell_orders_count": 72,
+      "market_id": "550116",
+      "order_book": {
+        "buy_orders": [
+          {
+            "price": 0.4,
+            "size": 1356.3,
+            "total": 5.4252
+          },
+          {
+            "price": 0.3,
+            "size": 1461.79,
+            "total": 4.38537
+          },
+          {
+            "price": 0.2,
+            "size": 6000.0,
+            "total": 12.0
+          },
+          {
+            "price": 0.1,
+            "size": 41467.1,
+            "total": 41.4671
+          }
+        ],
+        "sell_orders": [
+          {
+            "price": 1.0,
+            "size": 1820.99,
+            "total": 18.2099
+          },
+          {
+            "price": 1.2,
+            "size": 850.0,
+            "total": 10.200000000000001
+          },
+          {
+            "price": 1.3,
+            "size": 50.0,
+            "total": 0.65
+          },
+          {
+            "price": 1.4000000000000001,
+            "size": 10.0,
+            "total": 0.14
+          },
+          {
+            "price": 1.5,
+            "size": 500.0,
+            "total": 7.5
+          }
+        ]
+      },
+      "best_bid": 0.4,
+      "best_bid_size": 1356.3,
+      "best_ask": 1.0,
+      "best_ask_size": 1820.99,
+      "midpoint_probability": 0.7,
+      "spread": 0.6
+    }
+  }
+}
